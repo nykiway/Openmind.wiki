@@ -75,7 +75,7 @@
       },
     }
 
-   friendships: {
+    friendships: {
       12: {
         id: 1,
         userA_id: 2,
@@ -89,7 +89,6 @@
         
       },
     }
-    
   },
   
   ui: {
