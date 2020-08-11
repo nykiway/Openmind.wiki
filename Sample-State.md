@@ -1,3 +1,4 @@
+```
 {
   entities: {
     lists: {
@@ -100,3 +101,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
