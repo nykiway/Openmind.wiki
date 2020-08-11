@@ -51,12 +51,33 @@
 
 ***
 
-### `Likes`
+### `Favorites`
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
 | `id`                | integer       | not null, primary key            |
-| `list_id`           | integer       | not null, indexed, foreign key   |
-| `category`          | string        | not null, indexed                |
-| `duration`          | time          | not null                         |
+| `user_id`           | integer       | not null, indexed, foreign key   |
+| `meditation_id`     | integer       | not null, indexed, foreign key   |
 | `created_at`        | datetime      | not null                         |
 | `updated_at`        | datetime      | not null                         |
+
+* `meditation_id` references `meditations`
+* `user_id` references `users`
+* index on `user_id`
+* index on `meditation_id`
+
+***
+
+### `Friendships`
+
+|   **Column Name**   | **Data Type** |         **Details**              |
+|---------------------|---------------|----------------------------------|
+| `id`                | integer       | not null, primary key            |
+| `userA_id`          | integer       | not null, indexed, foreign key   |
+| `userB_id`          | integer       | not null, indexed, foreign key   |
+| `created_at`        | datetime      | not null                         |
+| `updated_at`        | datetime      | not null                         |
+
+* `userA_id` references `users`
+* `userB_id` references `users`
+* index on `userA_id`
+* index on `userB_id`
