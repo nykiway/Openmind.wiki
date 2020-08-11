@@ -40,14 +40,14 @@
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
 | `id`                | integer       | not null, primary key            |
-| `list_id`           | integer       | not null, indexed, foreign key   |
+| `meditation_name`   | string        | not null, indexed, unique        |
 | `category`          | string        | not null, indexed                |
 | `duration`          | time          | not null                         |
 | `created_at`        | datetime      | not null                         |
 | `updated_at`        | datetime      | not null                         |
 
-* `list_id` references `lists`
 * index on `category`
+* index on `meditation_name` unique
 
 ***
 
