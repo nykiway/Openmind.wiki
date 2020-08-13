@@ -1,9 +1,13 @@
 ## Welcome to the Openmind wiki!
 
+![openmind logo](https://ibb.co/rkN8LWg)
+
 ### Openmind Design Documents
 
 Check out the live page [here](www.nykiway.com).
 
 * [MVP List](https://github.com/nykiway/Openmind/wiki/MVP-List)
-* [Sample State](https://github.com/nykiway/Openmind/wiki/Sample-State)
 * [Schema](https://github.com/nykiway/Openmind/wiki/Schema)
+* [Sample State](https://github.com/nykiway/Openmind/wiki/Sample-State)
+* [Backend Routes](https://github.com/nykiway/Openmind/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/nykiway/Openmind/wiki/Backend-Routes)
