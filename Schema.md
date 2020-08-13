@@ -62,8 +62,8 @@
 
 * `meditation_id` references `meditations`
 * `user_id` references `users`
-* index on `user_id`
-* index on `meditation_id`
+* index on `user_id`, unique
+* index on `meditation_id`, unique
 
 ***
 
