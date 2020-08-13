@@ -1,1 +1,1 @@
-<p align="center">Created by Nicole 'Nyki' Wiehe. August 2020.</p>
+<p align="center">Clone of Headspace. Created by Nicole 'Nyki' Wiehe. August 2020.</p>
