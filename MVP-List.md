@@ -8,28 +8,35 @@ Openmind, a Headspace clone is an everyday mindfulness app full of guided medita
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (ie. listening to a meditation / creating playlist)
 
-### 3. Meditation / List - CRUD (02 Days)
+### 3. Meditation (02 Days)
+* Logged in users can listen to a meditation (index).
+* Logged in users can view current meditation (index).
+* Logged in users can view all meditations (show).
+
+### 4. Dashboard / Profile (02 Days)
+* Logged in users can view amount of sessions listened to.
+* Logged in users can view their lists.
+* Logged in users can have timeline of previously listened to meditations.
+
+### 5. List - CRUD (02 Days)
 * Logged in users can create / delete meditation lists
 * Logged in users can add / delete meditations from lists
 * Logged in users can edit list names
 * Bonus: users can favorite meditations
 
-### 4. Search (02 Days)
+### 6. Search (02 Days)
 * Logged in users can search for categories of meditations.
 
-### 5. Listening (01 Day)
+### 7. Listening (01 Day)
 * Logged in users can listen to a meditation.
 * Users can pause and play a meditation.
 * Users can select a time duration for the meditation.
 
-### 6. Dashboard & Profile (01 Days)
-* Logged in users have private dashboard to view friends, stats, lists of meditations
+### 8. Production README (0.5 Days)
 
-### 7. Friendship (01 Days)
+### 9. Bonus: Friendship (01 Days)
 * Users can add & delete friends
 * Users can provide encouragement if they need motivation
 
-### 8. Production README (0.5 Days)
-
-### 9. Bonus: Reminders (01 Day)
+### 10. Bonus: Reminders (01 Day)
 * Users can set notification reminders for user to meditate.
