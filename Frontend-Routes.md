@@ -12,7 +12,7 @@ The following routes defined in `App`, will render components between `NavBar` a
 General:
 
 * `/`
-  * Splash (landing page)
+  * `Splash` (landing page)
 * `/login`
   * `SessionForm`
 * `/signup`
@@ -38,4 +38,4 @@ Lists:
 * `/lists/:listId`
   * `ListShow`
 * `/lists/:listId/edit`
-  * ListForm
+  * `ListForm`
