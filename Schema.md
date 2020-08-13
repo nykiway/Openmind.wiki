@@ -51,6 +51,24 @@
 
 ***
 
+### `list_meditations`
+
+|   **Column Name**   | **Data Type** |         **Details**              |
+|---------------------|---------------|----------------------------------|
+| `id`                | integer       | not null, primary key            |
+| `list_id`           | integer.      | not null, foreign_key            |
+| `meditation_id`.    | integer       | not null, foreign_key            |
+| `created_at`        | datetime      | not null                         |
+| `updated_at`        | datetime      | not null                         |
+
+* `list_id` references `lists`
+* `meditation_id` references `meditations`
+* index on `list_id`
+* index on `meditation_id`
+
+
+***
+
 ### `favorites`
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
@@ -62,8 +80,8 @@
 
 * `meditation_id` references `meditations`
 * `user_id` references `users`
-* index on `user_id`, unique
-* index on `meditation_id`, unique
+* index on `user_id`, unique: true
+* index on `meditation_id`, unique: true
 
 ***
 
