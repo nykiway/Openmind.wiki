@@ -2,7 +2,9 @@
 ***
 ## Welcome to the Openmind wiki!
 
-![openmind logo](https://i.ibb.co/fML6Kcb/Untitled-Artwork-4.jpg)
+<p align="center"> 
+<img src="https://i.ibb.co/fML6Kcb/Untitled-Artwork-4.jpg">
+</p>
 
 ### Openmind Design Documents
 
