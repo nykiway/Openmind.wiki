@@ -1,15 +1,14 @@
 <p align="center"> 
 <img src="https://i.ibb.co/fML6Kcb/Untitled-Artwork-4.jpg">
-
-
-### Openmind Design Documents
-
-Check out the live page [here](www.nykiway.com).
-
-* [MVP List](https://github.com/nykiway/Openmind/wiki/MVP-List)
-* [Schema](https://github.com/nykiway/Openmind/wiki/Schema)
-* [Sample State](https://github.com/nykiway/Openmind/wiki/Sample-State)
-* [Backend Routes](https://github.com/nykiway/Openmind/wiki/Backend-Routes)
-* [Frontend Routes](https://github.com/nykiway/Openmind/wiki/Backend-Routes)
-
 </p>
+
+<h3 align="center">Openmind Design Documents 🧘 </h3>
+
+<p align="center">Check out the live page [here](www.nykiway.com).</p>
+<ul align="center">
+<a href="https://github.com/nykiway/Openmind/wiki/MVP-List" align="center">MVP List</a>
+<a href="https://github.com/nykiway/Openmind/wiki/Schema" align="center"Schema</a>
+<a href="https://github.com/nykiway/Openmind/wiki/Sample-State" align="center">Sample State</a>
+<a href="https://github.com/nykiway/Openmind/wiki/Backend-Routes" align="center">Backend Routes</a>
+<a href="https://github.com/nykiway/Openmind/wiki/Frontend-Routes" align="center">Frontend Routes</a>
+</ul>
