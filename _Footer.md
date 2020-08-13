@@ -1,1 +1,1 @@
-Created by Nicole 'Nyki' Wiehe. August 2020.
+<p align="center">Created by Nicole 'Nyki' Wiehe. August 2020.</p>
