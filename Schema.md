@@ -40,14 +40,14 @@
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
 | `id`                | integer       | not null, primary key            |
-| `meditation_name`   | string        | not null, indexed, unique        |
+| `name`              | string        | not null, indexed, unique        |
 | `category`          | string        | not null, indexed                |
 | `duration`          | time          | not null                         |
 | `created_at`        | datetime      | not null                         |
 | `updated_at`        | datetime      | not null                         |
 
 * index on `category`
-* index on `meditation_name` unique
+* index on `name` unique: true
 
 ***
 
@@ -56,8 +56,8 @@
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
 | `id`                | integer       | not null, primary key            |
-| `list_id`           | integer.      | not null, foreign_key            |
-| `meditation_id`.    | integer       | not null, foreign_key            |
+| `list_id`           | integer       | not null, foreign_key            |
+| `meditation_id`     | integer       | not null, foreign_key            |
 | `created_at`        | datetime      | not null                         |
 | `updated_at`        | datetime      | not null                         |
 
