@@ -6,9 +6,9 @@
 
 <p align="center">Check out the live page [here](www.nykiway.com).</p>
 <ul align="center">
-<a href="https://github.com/nykiway/Openmind/wiki/MVP-List" align="center">MVP List</a>
-<a href="https://github.com/nykiway/Openmind/wiki/Schema" align="center"Schema</a>
-<a href="https://github.com/nykiway/Openmind/wiki/Sample-State" align="center">Sample State</a>
-<a href="https://github.com/nykiway/Openmind/wiki/Backend-Routes" align="center">Backend Routes</a>
-<a href="https://github.com/nykiway/Openmind/wiki/Frontend-Routes" align="center">Frontend Routes</a>
+<a href="https://github.com/nykiway/Openmind/wiki/MVP-List" align="center">MVP List</a> •
+<a href="https://github.com/nykiway/Openmind/wiki/Schema" align="center"Schema</a> •
+<a href="https://github.com/nykiway/Openmind/wiki/Sample-State" align="center">Sample State</a> •
+<a href="https://github.com/nykiway/Openmind/wiki/Backend-Routes" align="center">Backend Routes</a> •
+<a href="https://github.com/nykiway/Openmind/wiki/Frontend-Routes" align="center">Frontend Routes</a> •
 </ul>
