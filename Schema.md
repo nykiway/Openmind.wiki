@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-### `Users`
+### `users`
  
 |   **Column Name**   | **Data Type** |         **Details**        |
 |---------------------|---------------|----------------------------|
@@ -19,7 +19,7 @@
 
 ***
 
-### `Lists`
+### `lists`
  
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
@@ -35,7 +35,7 @@
 
 ***
 
-### `Meditations`
+### `meditations`
  
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
@@ -51,7 +51,7 @@
 
 ***
 
-### `Favorites`
+### `favorites`
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
 | `id`                | integer       | not null, primary key            |
@@ -67,7 +67,7 @@
 
 ***
 
-### `Friendships`
+### `friendships`
 
 |   **Column Name**   | **Data Type** |         **Details**              |
 |---------------------|---------------|----------------------------------|
