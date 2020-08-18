@@ -3,7 +3,7 @@
 </p>
 <h3 align="center">Openmind Design Documents 🧘 </h3>
 
-<p align="center">Check out the live page <a href="www.nykiway.com">here</a></p>
+<p align="center">Check out the live page <a href="https://nw-openmind.herokuapp.com/#/login">here</a></p>
 <ul align="center">
 <a href="https://github.com/nykiway/Openmind/wiki/MVP-List" align="center">MVP List</a> •
 <a href="https://github.com/nykiway/Openmind/wiki/Schema" align="center">Schema</a> •
