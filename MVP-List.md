@@ -30,7 +30,6 @@ Openmind, a Headspace clone is an everyday mindfulness app full of guided medita
 ### 7. Listening (01 Day)
 * Logged in users can listen to a meditation.
 * Users can pause and play a meditation.
-* Users can select a time duration for the meditation.
 
 ### 8. Production README (0.5 Days)
 
